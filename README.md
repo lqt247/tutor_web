@@ -12,6 +12,7 @@ Nền tảng kết nối **phụ huynh** và **gia sư**: tìm gia sư, đặt l
 
 **https://tutor-web-b5bd.onrender.com**
 
+tài khoản admin: admin@gmail.com - 123456
 > Web chạy trên gói miễn phí nên sẽ ngủ khi không có người truy cập. Lần mở đầu tiên có thể mất khoảng 1 phút.
 
 ## ✨ Tính năng
